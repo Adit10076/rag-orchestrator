@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+confluent-kafka
+httpx
+pydantic
+ollama
